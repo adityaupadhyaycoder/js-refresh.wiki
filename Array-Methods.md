@@ -6,14 +6,14 @@ Ans:
 ### the callback function’s `this` would either default to `undefined`
 ### (in strict mode) or the global object (in non-strict mode).
 
-        
-         ` const obj = { multiplier: 2 };`
-          `const numbers = [1, 2, 3];`
-          `const result = numbers.myMap(function (num) {`
-            `return num * this.multiplier;`
-          `}, obj);`
+`const obj = { multiplier: 2 };`
+`const numbers = [1, 2, 3];`
+`const result = numbers.myMap(function (num) {`
+  `return num * this.multiplier;`
+`}, obj);`
 
-          `console.log(result); // Output: [2, 4, 6]`
+`console.log(result); // Output: [2, 4, 6]`
+
 
 ## CQ-2: What is need for returning the same array as the third argument inside the callback function ?
 
